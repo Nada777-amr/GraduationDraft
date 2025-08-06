@@ -1,0 +1,55 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+#blocklyDiv {
+  width: 100%;
+  height: 100%;
+}
+.blocklyToolboxDiv {
+  width: 72px !important;
+  background: #f0f4ff !important;
+  border-right: 2px solid #b6c6e3;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.blocklyTreeRow {
+  width: 56px !important;
+  height: 56px !important;
+  margin: 12px 0 !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+  transition: background 0.2s, border 0.2s;
+  border: 3px solid transparent !important;
+  cursor: pointer;
+  position: relative;
+}
+.blocklyTreeRow[aria-selected="true"] {
+  border: 3px solid #4f46e5 !important;
+  background: #e0e7ff !important;
+  box-shadow: 0 2px 8px #a5b4fc55;
+}
+.blocklyTreeLabel {
+  font-size: 1.2rem !important;
+  font-weight: bold !important;
+  color: #222 !important;
+  text-align: center !important;
+  width: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 48px !important;
+  text-shadow: 0 1px 2px #fff8;
+}
+.blocklyFlyout {
+  background: #f3f6fd !important;
+}
+.blocklyScrollbarHorizontal, .blocklyScrollbarVertical {
+  display: none !important;
+}

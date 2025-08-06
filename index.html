@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blockly EduBlocks-Style UI</title>
+  <!-- Load Blockly core library -->
+  <script src="https://unpkg.com/blockly@9.3.3/blockly.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Blockly workspace container -->
+  <div id="blocklyDiv"></div>
+  <!-- Blockly toolbox definition: categories and blocks -->
+  <xml id="toolbox" style="display: none">
+    <category name="HTML" colour="#3b82f6">
+      <block type="text_print"></block>
+      <block type="math_number"></block>
+    </category>
+    <category name="CSS" colour="#10b981">
+      <block type="controls_if"></block>
+      <block type="logic_compare"></block>
+    </category>
+    <category name="Logic" colour="#f59e0b">
+      <block type="logic_operation"></block>
+      <block type="controls_repeat_ext"></block>
+    </category>
+    <category name="Text" colour="#8b5cf6">
+      <block type="text"></block>
+      <block type="text_print_text"></block>
+    </category>
+  </xml>
+</body>
+</html>
+
