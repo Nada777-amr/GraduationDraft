@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scratch-Style Blockly Toolbox</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Blockly CDN -->
+  <script src="https://unpkg.com/blockly@9.3.3/blockly.min.js"></script>
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+
+
+      <div id="blocklyDiv" style="height: 100vh; width: 100%;"></div>
+
+    <xml id="toolbox" style="display: none">
+     
+        <category name="Basics" colour="#60a5fa">
+          <block type="doctype"></block>
+          <block type="html_tag"></block>
+          <block type="head_tag"></block>
+          <block type="title_tag"></block>
+          <block type="body_tag"></block>
+        </category>
+        <category name="Layout" colour="#60a5fa">
+          <block type="header"></block>
+          <block type="footer"></block>
+          <block type="nav"></block>
+          <block type="section"></block>
+          <block type="div"></block>
+          <block type="span"></block>
+          <block type="center"></block>
+          <block type="legend"></block>
+          <block type="main"></block>
+        </category>
+        <category name="Text" colour="#f472b6">
+          <block type="heading_block"></block>
+          <block type="br"></block>
+          <block type="paragraph"></block>
+        </category>
+        <category name="Lists" colour="#facc15">
+          <block type="ul"></block>
+          <block type="li"></block>
+          <block type="a"></block>
+          <block type="ol"></block>
+          <block type="dl"></block>
+          <block type="dt"></block>
+          <block type="dd"></block>
+        </category>
+        <category name="Media" colour="#6ee7b7">
+          <block type="video"></block>
+          <block type="audio"></block>
+          <block type="img"></block>
+        </category>
+        <category name="Forms" colour="#f472b6">
+          <block type="form_input"></block>
+        </category>
+        <category name="Tables" colour="#34d399">
+          <block type="th"></block>
+          <block type="tr"></block>
+          <block type="td"></block>
+          <block type="caption"></block>
+          <block type="colgroup"></block>
+          <block type="col"></block>
+          <block type="thead"></block>
+          <block type="tbody"></block>
+          <block type="tfoot"></block>
+        </category>
+      
+
+      <category name="Style"  expanded="false">
+        <category name="Selectors" colour="#34d399">
+          <block type="selector_id"></block>
+          <block type="selector_class"></block>
+          <block type="selector_multiple"></block>
+          <block type="selector_all"></block>
+          <block type="selector_attribute"></block>
+        </category>
+        <category name="Links" >
+          <block type="a_link"></block>
+          <block type="a_visited"></block>
+          <block type="a_hover"></block>
+          <block type="a_active"></block>
+        </category>
+        <category name="Effects" >
+          <block type="font_properties"></block>
+          <block type="text_appearance"></block>
+          <block type="text_spacing"></block>
+        </category>
+        <category name="Box" >
+          <block type="box_dimensions"></block>
+          <block type="box_margin"></block>
+          <block type="box_padding"></block>
+        </category>
+        <category name="Border" >
+          <block type="border_properties"></block>
+          <block type="outline_properties"></block>
+        </category>
+        <category name="BG" >
+          <block type="background_properties"></block>
+          <block type="box_shadow"></block>
+          <block type="opacity_property"></block>
+        </category>
+        <category name="Position" >
+          <block type="display_position"></block>
+          <block type="position_values"></block>
+        </category>
+      </category>
+
+     
+        <category name="Scripts" >
+          <block type="script_tag"></block>
+         
+        </category>
+         <category name="Events" colour="120">
+            <block type="on_click"></block>
+            <block type="on_hover"></block>
+            <block type="on_input"></block>
+            <block type="on_load"></block>
+            <block type="on_key_press"></block>
+          </category>
+    
+    </xml>
+  <script src="index.js"></script>
+
+
+</body>
+</html>
+

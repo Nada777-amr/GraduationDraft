@@ -1,0 +1,100 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+#blocklyDiv {
+  width: 100%;
+  height: 100%;
+}
+
+/* Scratch-style toolbox */
+.blocklyToolboxDiv {
+  width: 120px !important;
+  background: #f5f5f5 !important;
+  padding: 10px 0 !important;
+  box-shadow: 1px 0 2px rgba(0,0,0,0.1) !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Category containers */
+/* Category containers */
+.blocklyTreeRow {
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;      /* ✅ */
+  align-items: center !important;      /* ✅ */
+  justify-content: flex-start !important; /* ✅ */
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  padding: 0.375rem 0px !important;
+  position: relative;
+  overflow: visible;
+  line-height: 0px !important;
+}
+
+
+.blocklyTreeRow:hover {
+  background-color: #b2afaf38 !important;
+}
+
+/* Hide default elements */
+.blocklyToolboxCategory { margin: 0 !important; padding: 0 !important; }
+.blocklyTreeIcon { display: none !important; }
+.blocklyTreeIconClosed, .blocklyTreeIconOpen { display: none !important; }
+
+/* Labels */
+.blocklyTreeLabel {
+  font-size: 0.65rem !important;
+  color: #333 !important;
+  white-space: nowrap !important;
+  text-align: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  font-weight: normal !important;
+  position: relative;
+  z-index: 1;
+}
+
+/* Flyout */
+.blocklyFlyout {
+  background: #f5f5f5 !important;
+  border-left: 1px solid #e0e0e0 !important;
+}
+
+.blocklyScrollbarHorizontal, .blocklyScrollbarVertical {
+  display: none !important;
+}
+
+/* Custom circles */
+.scratch-circle {
+  width: 1.3rem !important;
+  height: 1.3rem !important;
+  margin: 8px auto !important;
+  border-radius: 50% !important;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.scratch-circle:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.scratch-circle.selected {
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.15) !important;
+}
+
+
